@@ -1,5 +1,5 @@
 Welcome to the FLExTrans wiki!
 
 * Version 1.1 available here: [FlexTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip).
-* Version 1.0.1 available here: [FlexTrans1.0.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous Versions/FlexTrans1.0.1.zip).
-* Version 1.0 available here: [FlexTrans1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous Versions/FlexTrans1.0.zip).
+* Version 1.0.1 available here: [FlexTrans 1.0.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.1.zip).
+* Version 1.0 available here: [FlexTrans 1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.zip).
