@@ -13,6 +13,6 @@
  * A few bug fixes.
 * FLExTrans Version 1.0 available here: [FlexTrans 1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.zip) - May 26, 2015.
 
-** Edit Transfer Rules with XMLMind XML Editor (XXE) **
+**Edit Transfer Rules with XMLMind XML Editor (XXE)**
 
 This editor give you a nice graphical interface for creating your transfer rules. More coming soon ...
