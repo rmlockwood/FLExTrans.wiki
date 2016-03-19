@@ -34,7 +34,7 @@ You are ready to start editing.
 
 Note: When using the Apertium tools, you will need to remove the element <!DOCTYPE> before processing with Apertium.
 
-##Steps for creating using a virtual Linux system to serve as the FLExTrans Apertium server
+##Steps for using a virtual Linux system to serve as the FLExTrans Apertium server
 
 1.	Download and install the [Apertium Linux] (http://wiki.apertium.org/wiki/Apertium_VirtualBox) system by going to this link following the “Step-by-Step Installation Instructions.”
 2.	Create a shared Linux folder that links to the folder where your FLExTrans output files get created. Do this by following the instructions on the web page under “Copying files between Windows and the Virtualbox.” You may be prompted for a password, use _apertium_.
