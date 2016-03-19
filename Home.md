@@ -1,4 +1,4 @@
-**Welcome to the FLExTrans wiki!**
+# Welcome to the FLExTrans wiki!
 
 * NEW! See below on how to process the transfer rules on your machine with a virtual machine.
 * NEW! See below on how to use the XMLMind XML Editor for your transfer rules.
