@@ -1,6 +1,7 @@
 **Welcome to the FLExTrans wiki!**
 
-* NEW! See below on how to use a XMLMind XML Editor for your transfer rules.
+* NEW! See below on how to process the transfer rules on your machine with a virtual machine.
+* NEW! See below on how to use the XMLMind XML Editor for your transfer rules.
 
 * FLExTrans Version 1.1.2 available here: [FlexTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) - August 19, 2015.
  * Bug fixes.
@@ -32,3 +33,17 @@ Here's the steps you take to get it working:
 You are ready to start editing.
 
 Note: When using the Apertium tools, you will need to remove the element <!DOCTYPE> before processing with Apertium.
+
+**Steps for creating using a virtual Linux system to serve as the FLExTrans Apertium server**
+
+1.	Download and install the [Apertium Linux] (http://wiki.apertium.org/wiki/Apertium_VirtualBox) system by going to this link following the “Step-by-Step Installation Instructions.”
+2.	Create a shared Linux folder that links to the folder where your FLExTrans output files get created. Do this by following the instructions on the web page under “Copying files between Windows and the Virtualbox.” You may be prompted for a password, use _apertium_.
+3.	If you are using XXE to edit your transfer files, skip to the next step. If not, put a [Makefile] (https://github.com/rmlockwood/FLExTrans/raw/master/VirtualMachineFiles/Makefile) into the output folder. The Makefile will run the Apertium tools whenever a file is out of date.
+4.	If you are using XXE to edit your transfer rules, Put this [Makefile] (https://github.com/rmlockwood/FLExTrans/raw/master/VirtualMachineFiles/ForXXE/Makefile) into the output folder. The Makefile will run the Apertium tools whenever a file is out of date. This version will call a Python script to strip out the <DOCTYPE> element before running the Apertium tools. You also need to copy the [Python script] (https://github.com/rmlockwood/FLExTrans/raw/master/VirtualMachineFiles/ForXXE/fix.py) to the output folder.
+5.	You can test to see if the Makefile is functioning. First you have to have a valid source_text.aper and bilingual.dix in your output folder. These are created by the FLExTrans modules: Extract Source Text and Extract Bilingual Dictionary. When these two files are there, type make when you are in the Linux shared folder. You should see that the following four files get created: bilingual.bin, transfer_rules.t1x.bin, target_text.aper and err_log.
+6.	Put a [script file] (https://github.com/rmlockwood/FLExTrans/raw/master/VirtualMachineFiles/do_make.sh) in your output folder. The script file (do_make.sh) merely changes directory to your output folder and calls the Makefile. If you didn’t use windows-shared as the name of your Linux folder, you need to change windows-shared in the file to the name of your shared folder under Linux.
+7.	Make the script file executable by typing the following command when you are in the Linux shared folder: **sudo chmod 777 do_make.sh** (the password, if prompted is: _apertium_)
+8.	Put a [crontab file] (https://github.com/rmlockwood/FLExTrans/raw/master/VirtualMachineFiles/crontab.txt) in your output file. If you didn’t use windows-shared as the name of your Linux folder, you need to change windows-shared throughout the file to the name of your shared folder under Linux.
+9.	Get it running on your system by typing **sudo crontab crontab.txt** This will run the script which runs the Makefile every 3 seconds so that your Apertium files stay continuously up-to-date.
+10.	You can test that the cron job is running the Apertium tools by typing **touch source_text.aper**. This will update the modification date of the file and the Makefile should automatically be run triggering the Apertium tools to create a new target_text.aper file. Type **ls -l target_text.aper** and you should see that the modification date is recent.
+Now whenever the bilingual dictionary file or the source text file gets changed, a new target text file will automatically get generated.
