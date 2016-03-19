@@ -16,7 +16,7 @@
 **Edit Transfer Rules with XMLMind XML Editor (XXE)**
 
 This editor give you a nice graphical interface for creating your transfer rules. 
-
+![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
 1.	Install XXE. See point 1 on this website: www.xlingpaper.org/?page_id=55 
 2.	Extract the zip file [ApertiumForXMLmind.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) to the %AppData%\XMLmind\XMLEditor5\addon folder
 3.	Either 
