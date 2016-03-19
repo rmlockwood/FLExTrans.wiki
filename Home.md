@@ -25,6 +25,7 @@ This editor give you a nice graphical interface for creating your transfer rules
   c)	Put this line in an existing transfer rule document: 
 
 <!DOCTYPE transfer PUBLIC "-//XMLmind//DTD transfer//EN" "transfer.dtd">
+
 4.	Start editing
 
 Note when using the Apertium tools, you will need to remove the element <> before processing with Apertium
