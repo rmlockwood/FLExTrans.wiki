@@ -21,8 +21,9 @@ This editor give you a nice graphical interface for creating your transfer rules
 2.	Extract the zip file [ApertiumForXMLmind.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) to the %AppData%\XMLmind\XMLEditor5\addon folder
 3.	Either 
   a)	Create a new Transfer Rule document (File->New->Apertium Transfer Rules Document->Minimal Rule Set) OR
-  b)    Use this initial transfer rule file [transfer_rules.t1x] (https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/transfer_rules.t1x)
-  b)	Put this line in an existing transfer rule document: 
+  b)    Use this initial transfer rule file [transfer_rules.t1x] (https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/transfer_rules.t1x) OR
+  c)	Put this line in an existing transfer rule document: 
+
 <!DOCTYPE transfer PUBLIC "-//XMLmind//DTD transfer//EN" "transfer.dtd">
 4.	Start editing
 
