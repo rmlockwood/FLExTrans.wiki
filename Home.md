@@ -16,7 +16,8 @@
 
 ##Edit Transfer Rules with XMLMind XML Editor (XXE)
 
-This editor give you a nice graphical interface for creating your transfer rules. 
+This editor give you a nice graphical interface for creating your transfer rules as shown in this example:
+
 ![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
 
 Here's the steps you take to get it working:
