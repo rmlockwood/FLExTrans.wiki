@@ -3,7 +3,7 @@
 * NEW! See below on how to process the transfer rules on your machine with a virtual machine.
 * NEW! See below on how to use the XMLMind XML Editor for your transfer rules.
 
-* FLExTrans Version 1.1.2 available here: [FlexTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) - August 19, 2015.
+* FLExTrans Version 1.1.2 available here: [FlexTrans.zip (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) - August 19, 2015.
  * Bug fixes.
 * Introducing the Sense Linker Tool. Automates linking source and target senses. Available here: [FlexTransSenseLinker.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FlexTransSenseLinker.zip) - August 21, 2015.
 * FLExTrans Version 1.1.1 available here: [FlexTrans 1.1.1.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.1.1.zip) - August 1, 2015.
