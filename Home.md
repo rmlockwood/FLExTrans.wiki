@@ -3,9 +3,11 @@
 * NEW! See below on how to process the transfer rules on your machine with a virtual machine.
 * NEW! See below on how to use the XMLMind XML Editor for your transfer rules.
 
-* FLExTrans Version 1.3.1 available here: [FlexTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) - April 15, 2016.
- * Allows for allomorphs of circumfixes.
-* FLExTrans Version 1.3 available here: [FlexTrans. 1.3.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.0.zip) - April 14, 2016.
+* FLExTrans Version 1.3.2 available here: [FlexTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) - April 23, 2016.
+ * Bug fixes.
+* FLExTrans Version 1.3.1 available here: [FlexTrans 1.3.1.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.1.zip) - April 15, 2016.
+ * Bug fixes.
+* FLExTrans Version 1.3 available here: [FlexTrans 1.3.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.0.zip) - April 14, 2016.
  * Allows for processing of infixes and circumfixes.
 * FLExTrans Version 1.1.2 available here: [FlexTrans 1.1.2.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.1.2.zip) - August 19, 2015.
  * Bug fixes.
