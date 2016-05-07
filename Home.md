@@ -24,7 +24,7 @@
 
 ##Download the Sense Linker Tool. 
 This tool automates linking source and target senses. 
-* SenseLinker Version 1.0 Available here: [FlexTransSenseLinker.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FlexTransSenseLinker.zip) - August 21, 2015.
+* SenseLinker Version 1.0 available here: [FlexTransSenseLinker.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FlexTransSenseLinker.zip) - August 21, 2015.
 
 ##Edit Transfer Rules with XMLMind XML Editor (XXE)
 
