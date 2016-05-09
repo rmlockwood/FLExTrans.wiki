@@ -4,7 +4,9 @@
 * NEW! See below on how to use the XMLMind XML Editor for your transfer rules.
 
 ## Download FLExTrans main modules
-* FLExTrans Version 1.3.3 available here: [FlexTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) - May 7, 2016.
+* FLExTrans Version 1.3.4 available here: [FlexTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FlexTrans.zip) - May 9, 2016.
+ * Bug fixes. Allow features through. Skip interlinear bundles where only the lexical entry is unlinked.
+* FLExTrans Version 1.3.3 available here: [FlexTrans 1.3.3.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.3.zip) - May 7, 2016.
  * Bug fixes. Skip affixes that have no gloss. Give an error for category abbreviations that contain a space.
 * FLExTrans Version 1.3.2 available here: [FlexTrans 1.3.2.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.2.zip) - April 23, 2016.
  * Bug fixes.
