@@ -44,8 +44,7 @@ Here's the steps you take to get it working:
   a)	Create a new Transfer Rule document (File->New->Apertium Transfer Rules Document->Minimal Rule Set) OR
   b)    Use this initial transfer rule file [transfer_rules.t1x] (https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/transfer_rules.t1x) OR
   c)	Put this line in an existing transfer rule document: 
-
->><!DOCTYPE transfer PUBLIC "-//XMLmind//DTD transfer//EN" "transfer.dtd">
+    <!DOCTYPE transfer PUBLIC "-//XMLmind//DTD transfer//EN" "transfer.dtd">
 
 You are ready to start editing.
 
