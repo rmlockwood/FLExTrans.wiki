@@ -8,7 +8,7 @@
  * FLExTrans 1.3.5 handles variants of senses.
  * SenseLinker 2.0 is a major enhancement that allows the user to see every sense in the text and what it is linked to. Senses that have links can be changed. Unlinked senses will have suggested target senses to link to (shown in blue) when there is a match or near match on gloss. Other senses where no match is found are shown in red. A list of all target senses is provided so the user can create links to whatever target sense he/she wants. 
 
-## Previous versions of FLExTrans main modules
+### Previous versions of FLExTrans main modules
 * FLExTrans Version 1.3.4 available here: [FlexTrans 1.3.4.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.4.zip) - May 9, 2016.
  * Bug fixes. Allow features through. Skip interlinear bundles where only the lexical entry is unlinked.
 * FLExTrans Version 1.3.3 available here: [FlexTrans 1.3.3.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.3.zip) - May 7, 2016.
@@ -29,7 +29,7 @@
  * A few bug fixes.
 * FLExTrans Version 1.0 available here: [FlexTrans 1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.zip) - May 26, 2015.
 
-##Previous versions of the Sense Linker Tool module
+###Previous versions of the Sense Linker Tool module
 This tool automates linking source and target senses. 
 * SenseLinker Version 1.0.1 available here: [FlexTransSenseLinker1.0.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTransSenseLinker1.0.1.zip) - May 7, 2015.
  * Better error if target database is missing.
