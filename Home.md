@@ -10,7 +10,7 @@
 ![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Images/SenseLinkerCapture.png)
  * SenseLinker 2.0.1 has a fix for refreshing the table after filtering or unfiltering. Also it disallows setting the Link It column to 1 if no target information is present.
 
-### Previous versions of FLExToolsWithFLExTrans main modules
+### Previous versions of FLExToolsWithFLExTrans
 * FLExToolsWithFLExTrans 1.3.5 (with SenseLinker 2.0): [FLExToolsWithFLExTrans 1.3.5.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.5.zip) - June 18, 2016.
 
 ### Previous versions of FLExTrans main modules
