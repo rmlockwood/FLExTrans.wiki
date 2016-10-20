@@ -8,6 +8,14 @@ Try it today.
 
 [Download & Install](https://github.com/rmlockwood/FLExTrans/wiki/Download-&-Install)
 
+# Screenshots
+##FLExTrans Modules Ready to Run
+##Sense Linker Tool
+![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Images/SenseLinkerCapture.png)
+##Live Rule Testing Tool
+##XML Rule Editing
+![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
+
 # Welcome to the FLExTrans wiki!
 
 * Important! See below on how to process the transfer rules on your machine with a virtual machine.
