@@ -19,7 +19,7 @@ Try it today.
 ![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Images/SenseLinkerCapture.png)
 ##Live Rule Testing Tool
 ![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Images/LiveRuleTester.png)
-##XML Rule Editing
+##XML Transfer Rule Editing
 ![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
 
 # Welcome to the FLExTrans wiki!
