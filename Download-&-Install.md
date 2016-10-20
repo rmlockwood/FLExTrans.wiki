@@ -10,9 +10,9 @@
 10.	You can now run the new virtual machine. On first boot it should look like [this] (http://tinodidriksen.com/uploads/Apertium-VirtualBox-20140418.png).
 11.	On the desktop double-click on the icon labeled Setup FLExTrans. If you are prompted for the password for apertium, use the password: apertium. This will set permissions and start a cron job.
 12. Try a test translation!
-		a. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
-		b. Close both sample FLEx projects.
-		b. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder
-		c. Click on the Run All (Modify)
-		d. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
-		e. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
+    1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
+    2. Close both sample FLEx projects.
+    3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder
+    4. Click on the Run All (Modify)
+    5. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
+    6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
