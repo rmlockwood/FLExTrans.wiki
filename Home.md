@@ -1,4 +1,4 @@
-#**FLExTrans**    A Linguist Friendly Machine Translation System for Low Resource Languages#
+#FLExTrans  --  A Linguist Friendly Machine Translation System for Low Resource Languages#
 
 Low-resource languages have largely been left out of the machine translation revolution. Because of insufficient text data, the results of using statistical machine translation are subpar. **FLExTrans** is a transfer-based machine translation system that is easy to use for ordinary linguists. 
 
