@@ -1,4 +1,4 @@
-## Installation Instructions when using the Apertium Virtual Machine (recommended)
+## Installation Instructions when using the Apertium virtual machine (recommended)
 _After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
 
 1.      Unzip the FLExToolsWithFLExTrans.zip file somewhere on your harddrive.
@@ -24,5 +24,5 @@ _After setting up the Apertium virtual machine. Transfer rules are automatically
     5. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
     6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
 
-## Installation Instructions when not using the Apertium Virtual Machine
-_Without the Apertium virtual machine, transfer rules need to be processed "manually" by posting them to a [website](uakari.ling.washington.edu/flextrans/). This requires an internet connection. This could be a preferred option if there is not enough bandwidth to download the large virtual machine file._
+## Installation Instructions when not using the Apertium virtual machine
+_Without the Apertium virtual machine, transfer rules need to be processed "manually" by posting them to a [website](uakari.ling.washington.edu/flextrans/). This requires an internet connection. This could be a preferred option if there is not enough bandwidth to download the large virtual machine file. With this option you will not be able to use the Live Rule Tester Tool which relies on the Apertium virtual machine._
