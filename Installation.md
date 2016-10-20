@@ -1,17 +1,21 @@
 ## Installation Instructions when using the Apertium Virtual Machine (recommended)
 _After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
 
+1.      Unzip the FLExToolsWithFLExTrans.zip file somewhere on your harddrive.
 1.	If you haven't already, install [VirtualBox] (https://www.virtualbox.org/).
-2.	Download the [virtual hard drive zip file] (https://github.com/rmlockwood/FLExTrans/raw/master/VirtualMachineFiles/asdfasdf.zip) - 966 MB. 
-3.	Unzip the file. There should be exactly one thing in the unzipped folder - the Virtual Disk Image (VDI) entitled Apertium FLExTrans (Lubuntu 16.04).
+2.	Download the [virtual hard drive zip file] (https://github.com/rmlockwood/FLExTrans/raw/master/ApertiumFLExTrans.zip) - 1.11 GB. 
+3.	Unzip the file. There should be exactly one thing in the unzipped folder - the Virtual Disk entitled Apertium ApertiumFLExTrans.ova.
 4.	Start VirtualBox and click "New" to create a new virtual machine.
 5.	Give it a name (e.g. FLExTrans Apertium)
-6.	For the OS Type, select Linux, Ubuntu.
+6.	For the OS Type, select Linux and Ubuntu.
 7.	For Memory, give it at 512 MB RAM.
-8.	For Hard Disk, select the "Use an existing virtual hard drive file" radio button. Pick Apertium FLExTrans (Lubuntu 16.04).vdi from the drop-down menu, or if it isn't there, click the folder icon with the green arrow to the right and navigate to wherever you unzipped the file to. Finish the process by clicking "Create".
-9.	Set up a shared folder. Select Machine > Settings > Shared Folders from the menu. Click the plus icon to add a new shared folder. For the folder path, navigate to where you unzipped FLExTrans to the FLExToolsX.X.X\FlexTools\Output folder. The Folder Name should be set to Output. Make sure you tick the "Auto-mount" option.
-10.	You can now run the new virtual machine. On first boot it should look like [this] (http://tinodidriksen.com/uploads/Apertium-VirtualBox-20140418.png).
-11.	On the desktop double-click on the icon labeled Setup FLExTrans. If you are prompted for the password for apertium, use the password: apertium. This will set permissions and start a cron job.
+8.	For Hard Disk, select the "Use an existing virtual hard drive file" radio button. Pick ApertiumFLExTrans.ova from the drop-down menu, or if it isn't there, click the folder icon with the green arrow to the right and navigate to wherever you unzipped the file to. Finish the process by clicking "Create".
+9.	Set up a shared folder. 
+    1. Select Machine > Settings > Shared Folders from the menu. 
+    2. Click the plus icon to add a new shared folder. For the folder path, navigate to where you unzipped the FLExToolsWithFLExTrans.zip file down to the FLExToolsX.X.X\FlexTools\Output folder. 
+    3. The Folder Name should be set to Output. Make sure you tick the "Auto-mount" option.
+10.	You can now start the new virtual machine. On first boot it should look like [this] (https://github.com/rmlockwood/FLExTrans/raw/master/Images/ApertiumVM.png).
+11.	On the desktop double-click on the icon labeled "Setup FLExTrans". If you are prompted for the password for apertium, use the password: apertium. _Running this script will set permissions and start a "cron" job which does the automatic processing of the transfer file._
 12. Try a test translation!
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
     2. Close both sample FLEx projects.
@@ -21,4 +25,4 @@ _After setting up the Apertium virtual machine. Transfer rules are automatically
     6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
 
 ## Installation Instructions when not using the Apertium Virtual Machine
-_Without the Apertium virtual machine transfer rules need to be processed "manually" by posting them to a [website](uakari.ling.washington.edu/flextrans/). This requires an internet connection. This could be a preferred option if there is not enough bandwidth to download the large virtual machine file._
+_Without the Apertium virtual machine, transfer rules need to be processed "manually" by posting them to a [website](uakari.ling.washington.edu/flextrans/). This requires an internet connection. This could be a preferred option if there is not enough bandwidth to download the large virtual machine file._
