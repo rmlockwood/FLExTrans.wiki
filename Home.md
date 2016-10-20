@@ -11,6 +11,10 @@ Try it today.
 # Screenshots
 ##FLExTrans Modules Ready to Run
 ![Modules](https://github.com/rmlockwood/FLExTrans/raw/master/Images/FLExTransModules.png)
+##Source Text Analyzed
+![SourceAnalyzed](https://github.com/rmlockwood/FLExTrans/raw/master/Images/GermanAnalyzed.png)
+##Resulting Target Text After Translation
+![TargetResult](https://github.com/rmlockwood/FLExTrans/raw/master/Images/SwedishResult.png)
 ##Sense Linker Tool
 ![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Images/SenseLinkerCapture.png)
 ##Live Rule Testing Tool
