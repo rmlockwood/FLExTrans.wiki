@@ -14,3 +14,9 @@ Now you can download one zip file that has everything you need (Python must be i
 
 ## August 21, 2015 Introducing the Sense Linker tool
 This tool automates linking source and target senses.
+
+## March 9, 2016 Introducing a GUI editor for transfer rule files
+Use XML Mind's XML Editor (XXE) to edit the XML-formatted transfer rules. By using this editor you avoid the pitfalls of editing an XML file in a text editor. With XXE you don't have to deal with <> notation. You can't make an incorrectly structure rule file. Validation checks are done to make sure references to things like categories or variables are correct and much much more.
+![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
+
+## May 26, 2015 FLExTrans is Born!
