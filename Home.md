@@ -6,7 +6,7 @@ It is linguist-friendly because a central component is the intuitive application
 
 Try it today.
 
-[Download](https://github.com/rmlockwood/FLExTrans/wiki/Download-&-Install) & [Install](https://github.com/rmlockwood/FLExTrans/wiki/Installation)
+[Download](https://github.com/rmlockwood/FLExTrans/wiki/Download) & [Install](https://github.com/rmlockwood/FLExTrans/wiki/Installation)
 
 # Screenshots
 ##FLExTrans Modules Ready to Run
