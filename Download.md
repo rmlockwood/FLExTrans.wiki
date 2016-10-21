@@ -1,6 +1,8 @@
 ## Latest Version
 [FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) - October 21, 2016
 
+See [Installation] (https://github.com/rmlockwood/FLExTrans/wiki/Installation#installation-instructions-when-using-the-apertium-virtual-machine-recommended) for instructions on installing.
+
 ### Previous versions of FLExToolsWithFLExTrans
 * FLExToolsWithFLExTrans 1.3.5 (with SenseLinker 2.0): [FLExToolsWithFLExTrans 1.3.5.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.5.zip) - June 18, 2016.
 
