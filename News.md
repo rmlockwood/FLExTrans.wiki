@@ -1,6 +1,10 @@
-## October 21 2016 - Introducing the **Live Rule Tester** tool. 
+## October 21 2016 - Introducing the **Live Rule Tester** tool. New virtual machine setup.
 With this tool you can quickly test one or more transfer rules against words or sentences from your source text.
 ![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Images/LiveRuleTester.png)
+Also with FLExTrans 1.3.6 comes a new virtual machine setup that makes it easy to get the Apertium virtual machine set up to do automatic transfer rule processing. The installation instructions explain all you need to do. And now the virtual machine not only processes your transfer rules, but it also is used for the Live Rule Tester tool. 
+There is a new Output folder under FlexTools where all the output file get put by default. Under Output is a LiveRuleTester folder which is used by the new tool.
+
+Also with FLExTrans 1.3.6 comes two sample FLEx projects for German and Swedish. Out of the box, FLEx trans is set up to translate a sentence from the sample German project to the sample Swedish project. See the end of the installation instructions.
 
 ## June 21, 2016 Download one zip file with everything
 Now you can download one zip file that has everything you need (Python must be installed [separately](https://github.com/cdfarrow/FLExTools/wiki#Requirements)). It has FLExTools with FLExTrans and SenseLinker modules.
