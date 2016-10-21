@@ -1,1 +1,5 @@
 The main documentation that exists right now is Ron's thesis, [A Linguist-Friendly Machine Translation System for Low-Resource Languages](https://digital.lib.washington.edu/researchworks/handle/1773/33999).
+
+Ron welcomes your emails for any help you need.
+
+Proper documentation coming soon.
