@@ -1,0 +1,2 @@
+October 21 2016 - Introducing the **Live Rule Tester** tool. With this tool you can quickly test one or more transfer rules against words or sentences from your source text.
+![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Images/LiveRuleTester.png)
