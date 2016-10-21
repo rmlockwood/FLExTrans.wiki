@@ -22,11 +22,6 @@ Try it today.
 ##XML Transfer Rule Editing
 ![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
 
-# Welcome to the FLExTrans wiki!
-
-* Important! See below on how to process the transfer rules on your machine with a virtual machine.
-* Important! See below on how to use the XMLMind XML Editor for your transfer rules.
-
 ## NEW! Download one zip file that has everything you need (Python must be installed [separately](https://github.com/cdfarrow/FLExTools/wiki#Requirements)). It has FLExTools with FLExTrans and SenseLinker modules.
 * [FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) - June 21, 2016 - contains FLExTrans Version 1.3.5 and SenseLinker Version 2.0.1
  * FLExTrans 1.3.5 handles variants of senses.
@@ -34,35 +29,6 @@ Try it today.
 ![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Images/SenseLinkerCapture.png)
  * SenseLinker 2.0.1 has a fix for refreshing the table after filtering or unfiltering. Also it disallows setting the Link It column to 1 if no target information is present.
 
-### Previous versions of FLExToolsWithFLExTrans
-* FLExToolsWithFLExTrans 1.3.5 (with SenseLinker 2.0): [FLExToolsWithFLExTrans 1.3.5.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.5.zip) - June 18, 2016.
-
-### Previous versions of FLExTrans main modules
-* FLExTrans Version 1.3.4 available here: [FlexTrans 1.3.4.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.4.zip) - May 9, 2016.
- * Bug fixes. Allow features through. Skip interlinear bundles where only the lexical entry is unlinked.
-* FLExTrans Version 1.3.3 available here: [FlexTrans 1.3.3.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.3.zip) - May 7, 2016.
- * Bug fixes. Skip affixes that have no gloss. Give an error for category abbreviations that contain a space.
-* FLExTrans Version 1.3.2 available here: [FlexTrans 1.3.2.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.2.zip) - April 23, 2016.
- * Bug fixes.
-* FLExTrans Version 1.3.1 available here: [FlexTrans 1.3.1.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.1.zip) - April 15, 2016.
- * Bug fixes.
-* FLExTrans Version 1.3 available here: [FlexTrans 1.3.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.0.zip) - April 14, 2016.
- * Allows for processing of infixes and circumfixes.
-* FLExTrans Version 1.1.2 available here: [FlexTrans 1.1.2.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.1.2.zip) - August 19, 2015.
- * Bug fixes.
-* FLExTrans Version 1.1.1 available here: [FlexTrans 1.1.1.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.1.1.zip) - August 1, 2015.
- * A few bug fixes.
-* FLExTrans Version 1.1 available here: [FlexTrans 1.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.1.zip) - July 17, 2015.
- * Handles irregularly inflected forms. Handles morphology on initial component of a complex form. Preserves case on words. 
-* FLExTrans Version 1.0.1 available here: [FlexTrans 1.0.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.1.zip) - June 10, 2015.
- * A few bug fixes.
-* FLExTrans Version 1.0 available here: [FlexTrans 1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.zip) - May 26, 2015.
-
-###Previous versions of the Sense Linker Tool module
-This tool automates linking source and target senses. 
-* SenseLinker Version 1.0.1 available here: [FlexTransSenseLinker1.0.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTransSenseLinker1.0.1.zip) - May 7, 2015.
- * Better error if target database is missing.
-* SenseLinker Version 1.0 available here: [FlexTransSenseLinker1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTransSenseLinker1.0.zip) - August 21, 2015.
 
 ##Edit Transfer Rules with XMLMind XML Editor (XXE)
 
