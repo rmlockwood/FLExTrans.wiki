@@ -3,7 +3,7 @@ _After setting up the Apertium virtual machine. Transfer rules are automatically
 
 1.      Unzip the FLExToolsWithFLExTrans.zip file somewhere on your harddrive.
 1.	If you haven't already, install [VirtualBox] (https://www.virtualbox.org/).
-2.	Download the [virtual hard drive zip file] (https://github.com/rmlockwood/FLExTrans/raw/master/ApertiumFLExTrans.zip) - 1.11 GB. 
+2.	Download the [virtual hard drive zip file] (https://drive.google.com/open?id=0Bxocj7VYpFUAUDBGckNXV3FyMzQ) - 1.11 GB. 
 3.	Unzip the file. There should be exactly one thing in the unzipped folder - the Virtual Disk entitled Apertium ApertiumFLExTrans.ova.
 4.	Start VirtualBox and click "New" to create a new virtual machine.
 5.	Give it a name (e.g. FLExTrans Apertium)
