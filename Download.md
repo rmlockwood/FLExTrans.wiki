@@ -1,5 +1,5 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (with the new Live Rule Tester 1.0) - October 21, 2016
+[FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.3.6 with the new Live Rule Tester 1.0) - October 21, 2016
 
 See [Installation] (https://github.com/rmlockwood/FLExTrans/wiki/Installation#installation-instructions-when-using-the-apertium-virtual-machine-recommended) for instructions on installing.
 
