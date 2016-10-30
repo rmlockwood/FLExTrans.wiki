@@ -9,9 +9,9 @@ _After setting up the Apertium virtual machine. Transfer rules are automatically
 3.	Unzip the file. There should be exactly one thing in the unzipped folder - the virtual disk file called ApertiumFLExTrans.vdi.
 4.	Start VirtualBox and click "New" to create a new virtual machine.
 5.	Give it a name (e.g. FLExTrans Apertium).
-6.	For the OS Type, select Linux and Ubuntu.
+6.	For the OS Type, select Linux and Ubuntu (64-bit).
 7.	For Memory, give it 512 MB RAM.
-8.	For Hard Disk, select the "Use an existing virtual hard drive file" radio button. Pick ApertiumFLExTrans.ova from the drop-down menu, or if it isn't there, click the folder icon with the green arrow to the right and navigate to wherever you unzipped the file to. Finish the process by clicking "Create".
+8.	For Hard Disk, select the "Use an existing virtual hard disk file" radio button. Pick ApertiumFLExTrans.vdi from the drop-down menu, or if it isn't there, click the folder icon with the green arrow to the right and navigate to wherever you unzipped the file to. Finish the process by clicking "Create".
 9.	Set up a shared folder for the virtual machine. 
     1. Select Machine > Settings > Shared Folders from the menu. 
     2. Click the plus icon to add a new shared folder. For the folder path, navigate to where you unzipped the FLExToolsWithFLExTrans.zip file down to the FLExToolsX.X.X\FlexTools\Output folder. 
