@@ -18,6 +18,6 @@ Try it today.
 ##Sense Linker Tool
 ![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/SenseLinkerCapture.png)
 ##Live Rule Testing Tool
-![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/ImagesDoc//LiveRuleTester.png)
+![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Images/Doc/LiveRuleTester.png)
 ##XML Transfer Rule Editing
 ![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
