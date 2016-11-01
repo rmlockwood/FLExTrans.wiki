@@ -16,7 +16,7 @@ _After setting up the Apertium virtual machine. Transfer rules are automatically
     1. Select Machine > Settings > Shared Folders from the menu. 
     2. Click the plus icon to add a new shared folder. For the folder path, navigate to where you unzipped the FLExToolsWithFLExTrans.zip file down to the FLExToolsX.X.X\FlexTools\Output folder. 
     3. The Folder Name should be set to Output. Make sure you tick the "Auto-mount" option.
-10.	You can now start the new virtual machine. On first boot it should look like this.![this] (https://github.com/rmlockwood/FLExTrans/raw/master/Images/ApertiumVM.png)
+10.	You can now start the new virtual machine. On first boot it should look like this.![this] (https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/ApertiumVM.png)
 11.	On the desktop double-click on the icon labeled "flextrans-setup". If you are prompted for the password for apertium, use the password: apertium. _Running this script will set permissions and start a "cron" job which does the automatic processing of the transfer file._
 12. Try a test translation!
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
