@@ -10,14 +10,14 @@ Try it today.
 
 # Screenshots
 ##FLExTrans Modules Ready to Run
-![Modules](https://github.com/rmlockwood/FLExTrans/raw/master/Images/FLExTransModules.png)
+![Modules](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/FLExTransModules.png)
 ##Source Text Analyzed
-![SourceAnalyzed](https://github.com/rmlockwood/FLExTrans/raw/master/Images/GermanAnalyzed.png)
+![SourceAnalyzed](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/GermanAnalyzed.png)
 ##Resulting Target Text After Translation
-![TargetResult](https://github.com/rmlockwood/FLExTrans/raw/master/Images/SwedishResult.png)
+![TargetResult](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/SwedishResult.png)
 ##Sense Linker Tool
-![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Images/SenseLinkerCapture.png)
+![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/SenseLinkerCapture.png)
 ##Live Rule Testing Tool
-![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Images/LiveRuleTester.png)
+![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/ImagesDoc//LiveRuleTester.png)
 ##XML Transfer Rule Editing
 ![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
