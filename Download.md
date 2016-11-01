@@ -1,9 +1,12 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.3.6 with the new Live Rule Tester 1.0) - October 21, 2016
+[FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.3.7 with SenseLinker 2.1 and the new Live Rule Tester 1.0) - November 1, 2016
+* SenseLinker now has checkboxes for the Link It column
 
 See [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
 
 ### Previous versions of FLExToolsWithFLExTrans
+* (FLExTrans 1.3.6 with SenseLinker 2.0.1 and the new Live Rule Tester 1.0) [FLExToolsWithFLExTrans.zip 1.3.6] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans 1.3.6.zip)  - October 21, 2016
+
 * FLExToolsWithFLExTrans 1.3.5 (with SenseLinker 2.0): [FLExToolsWithFLExTrans 1.3.5.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.5.zip) - June 18, 2016.
 
 ### Previous versions of FLExTrans main modules
