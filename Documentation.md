@@ -2,4 +2,4 @@ The main documentation that exists right now is Ron's thesis, [A Linguist-Friend
 
 Ron welcomes your emails for any help you need.
 
-Proper documentation coming soon.
+Proper documentation coming soon[.](http://htmlpreview.github.io/?https://raw.githubusercontent.com/rmlockwood/FLExTrans/master/Doc/UserDoc.htm)
