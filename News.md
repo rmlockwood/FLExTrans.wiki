@@ -1,4 +1,4 @@
-## October 21 2016 - Introducing the **Live Rule Tester** tool. New virtual machine setup.
+## October 21, 2016 - Introducing the **Live Rule Tester** tool. New virtual machine setup.
 With this tool you can quickly test one or more transfer rules against words or sentences from your source text. This tool is especially helpful for finding out why transfer rules are doing what you expect them to do. You can zero in on the problem by selecting just one source word and applying the pertinent transfer rule.
 ![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/LiveRuleTester.png)
 Also with FLExTrans 1.3.6 comes a new virtual machine setup that makes it easy to get the Apertium virtual machine set up to do automatic transfer rule processing. The installation instructions explain all you need to do. And now the virtual machine not only processes your transfer rules, but it also is used for the Live Rule Tester tool. 
