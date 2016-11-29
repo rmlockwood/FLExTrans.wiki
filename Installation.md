@@ -1,4 +1,4 @@
-FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools requires Python which must be installed [separately](https://github.com/cdfarrow/FLExTools/wiki#Requirements).
+IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools is part of the download for FLEXTrans. FLExTools requires **Python** which must be installed separately. Please see [these instructions] (https://github.com/cdfarrow/FLExTools/wiki#Requirements) on the FLExTools Wiki.
 
 ## Installation Instructions when using the Apertium virtual machine (recommended)
 _After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
