@@ -1,9 +1,11 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.3.8 with Sense Linker 2.1 and the new Live Rule Tester 1.0.1) - November 8, 2016
-* Live Rule Tester now has a more compact interface
+[FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.3.9 with Sense Linker 2.1 and the new Live Rule Tester 1.0.1) - November 29, 2016
+* Support for a scripture text as the text to translate
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
 ### Previous versions of FLExToolsWithFLExTrans
+* (FLExTrans 1.3.8 with SenseLinker 2.1 and the new Live Rule Tester 1.0.01) [FLExToolsWithFLExTrans.zip 1.3.8] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.8.zip) - November 8, 2016
+ * Sense Linker now has checkboxes for the Link It column
 * (FLExTrans 1.3.7 with SenseLinker 2.0.1 and the new Live Rule Tester 1.0) [FLExToolsWithFLExTrans.zip 1.3.7] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.7.zip) - November 1, 2016
  * Sense Linker now has checkboxes for the Link It column
 * (FLExTrans 1.3.6 with SenseLinker 2.0.1 and the new Live Rule Tester 1.0) [FLExToolsWithFLExTrans.zip 1.3.6] (https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.6.zip) - October 21, 2016
