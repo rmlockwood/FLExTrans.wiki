@@ -1,5 +1,5 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.3.9 with Sense Linker 2.1 and the new Live Rule Tester 1.0.1) - November 29, 2016
+[FLExToolsWithFLExTrans.zip] (https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.3.9 with Sense Linker 2.1 and the new Live Rule Tester 1.0.2) - January 18, 2017
 * Support for a scripture text as the text to translate
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
