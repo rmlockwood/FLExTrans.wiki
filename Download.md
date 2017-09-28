@@ -36,7 +36,7 @@ Click on the above link to download FLExTrans. See the [Installation](https://gi
  * A few bug fixes.
 * FLExTrans Version 1.0 available here: [FlexTrans 1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.zip) - May 26, 2015.
 
-###Previous versions of the Sense Linker Tool module
+### Previous versions of the Sense Linker Tool module
 This tool automates linking source and target senses. 
 * SenseLinker Version 1.0.1 available here: [FlexTransSenseLinker1.0.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTransSenseLinker1.0.1.zip) - May 7, 2016.
  * Better error if target database is missing.
