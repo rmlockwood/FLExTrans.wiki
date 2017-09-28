@@ -9,15 +9,15 @@ Try it today.
 [Download](https://github.com/rmlockwood/FLExTrans/wiki/Download) & [Install](https://github.com/rmlockwood/FLExTrans/wiki/Installation)
 
 # Screenshots
-##FLExTrans Modules Ready to Run
+## FLExTrans Modules Ready to Run
 ![Modules](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/FLExTransModules.png)
-##Source Text Analyzed
+## Source Text Analyzed
 ![SourceAnalyzed](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/GermanAnalyzed.png)
-##Resulting Target Text After Translation
+## Resulting Target Text After Translation
 ![TargetResult](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/SwedishResult.png)
-##Sense Linker Tool
+## Sense Linker Tool
 ![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/SenseLinkerCapture.png)
-##Live Rule Testing Tool
+## Live Rule Testing Tool
 ![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/LiveRuleTester.png)
-##XML Transfer Rule Editing
+## XML Transfer Rule Editing
 ![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
