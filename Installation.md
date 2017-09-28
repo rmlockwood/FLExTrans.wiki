@@ -1,11 +1,11 @@
-IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools is part of the download for FLEXTrans. FLExTools requires **Python** which must be installed separately. Please see [these instructions] (https://github.com/cdfarrow/FLExTools/wiki#Requirements) on the FLExTools Wiki.
+IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools is part of the download for FLEXTrans. FLExTools requires **Python** which must be installed separately. Please see [these instructions](https://github.com/cdfarrow/FLExTools/wiki#Requirements) on the FLExTools Wiki.
 
 ## Installation Instructions when using the Apertium virtual machine (recommended)
 _After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
 
-1.      Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
-1.	If you haven't already, install [VirtualBox] (https://www.virtualbox.org/).
-2.	Download the [virtual hard drive zip file] (https://drive.google.com/uc?export=download&id=0Bxocj7VYpFUAUDBGckNXV3FyMzQ) - 1.03 GB. 
+1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
+1.	If you haven't already, install [VirtualBox](https://www.virtualbox.org/).
+2.	Download the [virtual hard drive zip file](https://drive.google.com/uc?export=download&id=0Bxocj7VYpFUAUDBGckNXV3FyMzQ) - 1.03 GB. 
 3.	Unzip the file. There should be exactly one thing in the unzipped folder - the virtual disk file called ApertiumFLExTrans.vdi.
 4.	Start VirtualBox and click "New" to create a new virtual machine.
 5.	Give it a name (e.g. FLExTrans Apertium).
@@ -16,7 +16,7 @@ _After setting up the Apertium virtual machine. Transfer rules are automatically
     1. Select Machine > Settings > Shared Folders from the menu. 
     2. Click the plus icon to add a new shared folder. For the folder path, navigate to where you unzipped the FLExToolsWithFLExTrans.zip file down to the FLExToolsX.X.X\FlexTools\Output folder. 
     3. The Folder Name should be set to Output. Make sure you tick the "Auto-mount" option.
-10.	You can now start the new virtual machine. On first boot it should look like this.![this] (https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/ApertiumVM.png)
+10.	You can now start the new virtual machine. On first boot it should look like this.![this](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/ApertiumVM.png)
 11.	On the desktop double-click on the icon labeled "flextrans-setup". If you are prompted for the password for apertium, use the password: apertium. _Running this script will set permissions and start a "cron" job which does the automatic processing of the transfer file._
 12. Try a test translation!
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
