@@ -1,6 +1,21 @@
 IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools is part of the download for FLEXTrans. FLExTools requires **Python** which must be installed separately. Please see [these instructions](https://github.com/cdfarrow/FLExTools/wiki#Requirements) on the FLExTools Wiki.
 
-## Installation Instructions when using the Apertium virtual machine (recommended)
+## Installation Instructions when using Apertium using the Windows Subsystem for Linux (recommended)
+_After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
+
+1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
+2. Install the Windows Subsystem for Linux: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
+3. Install the Apertium system in the Linux subsystem: http://wiki.apertium.org/wiki/Install_Apertium_core_using_packaging
+(the stable release may not work, so the nightly release is advised) 
+4. Try a test translation!
+    1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
+    2. Close both sample FLEx projects.
+    3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder
+    4. Click on the Run All (Modify) button to run all the FLExTrans modules.
+    5. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
+    6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
+
+## Installation Instructions when using the Apertium virtual machine
 _After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
 
 1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
