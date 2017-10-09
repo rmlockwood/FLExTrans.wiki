@@ -7,7 +7,12 @@ IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools
 2. Install the Windows Subsystem for Linux: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
 3. Install the Apertium system in the Linux subsystem: http://wiki.apertium.org/wiki/Install_Apertium_core_using_packaging
 (Follow the instructions under the heading Debian-based and use the nightly release) 
-4. Try a test translation!
+4. Install Python for use with WSL
+    1. Open a Bash window (press the Windows key and "r", then type "bash" and Enter)
+    2. In the Bash window, type the following:
+         sudo apt-get install python
+    3. Follow the prompts
+5. Try a test translation!
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
     2. Close both sample FLEx projects.
     3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder
