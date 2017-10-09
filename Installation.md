@@ -18,7 +18,7 @@ IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools
 ## Installation Instructions when using the Apertium virtual machine
 _After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
 
-1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
+1. Unzip the [FLExToolsWithFLExTrans.zip 1.3.10](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.10.zip) file somewhere on your harddrive.
 1.	If you haven't already, install [VirtualBox](https://www.virtualbox.org/).
 2.	Download the [virtual hard drive zip file](https://drive.google.com/uc?export=download&id=0Bxocj7VYpFUAUDBGckNXV3FyMzQ) - 1.03 GB. 
 3.	Unzip the file. There should be exactly one thing in the unzipped folder - the virtual disk file called ApertiumFLExTrans.vdi.
