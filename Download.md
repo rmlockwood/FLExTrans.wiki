@@ -1,43 +1,45 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.3.10 with Sense Linker 2.2 and the new Live Rule Tester 2.0) - January 25, 2017
-* Live Rule Tester: Support for advanced Apertium transfer using 3 rule files.
-* Main modules: bug fixes
+[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.4 with Sense Linker 2.2 and Live Rule Tester 2.0) - October 10, 2017
+* Main modules: Use the Windows 10 Linux subsystem for the Apertium piece.
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
 ### Previous versions of FLExToolsWithFLExTrans
+* (FLExTrans 1.3.10 with Sense Linker 2.2 and the new Live Rule Tester 2.0) [FLExToolsWithFLExTrans.zip 1.3.10](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.10.zip) - January 25, 2017
+    * Live Rule Tester: Support for advanced Apertium transfer using 3 rule files.
+    * Main modules: bug fixes
 * (FLExTrans 1.3.9 with SenseLinker 2.1 and the new Live Rule Tester 1.0.2) [FLExToolsWithFLExTrans.zip 1.3.9](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.9.zip) - January 18, 2017
- * Support for a scripture text as the text to translate
+    * Support for a scripture text as the text to translate
 * (FLExTrans 1.3.8 with SenseLinker 2.1 and the new Live Rule Tester 1.0.1) [FLExToolsWithFLExTrans.zip 1.3.8](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.8.zip) - November 8, 2016
- * Sense Linker now has checkboxes for the Link It column
+    * Sense Linker now has checkboxes for the Link It column
 * (FLExTrans 1.3.7 with SenseLinker 2.0.1 and the new Live Rule Tester 1.0) [FLExToolsWithFLExTrans.zip 1.3.7](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.7.zip) - November 1, 2016
- * Sense Linker now has checkboxes for the Link It column
+    * Sense Linker now has checkboxes for the Link It column
 * (FLExTrans 1.3.6 with SenseLinker 2.0.1 and the new Live Rule Tester 1.0) [FLExToolsWithFLExTrans.zip 1.3.6](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.6.zip) - October 21, 2016
 
 * FLExToolsWithFLExTrans 1.3.5 (with SenseLinker 2.0): [FLExToolsWithFLExTrans 1.3.5.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.5.zip) - June 18, 2016.
 
 ### Previous versions of FLExTrans main modules
 * FLExTrans Version 1.3.4 available here: [FlexTrans 1.3.4.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.4.zip) - May 9, 2016.
- * Bug fixes. Allow features through. Skip interlinear bundles where only the lexical entry is unlinked.
+    * Bug fixes. Allow features through. Skip interlinear bundles where only the lexical entry is unlinked.
 * FLExTrans Version 1.3.3 available here: [FlexTrans 1.3.3.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.3.zip) - May 7, 2016.
- * Bug fixes. Skip affixes that have no gloss. Give an error for category abbreviations that contain a space.
+    * Bug fixes. Skip affixes that have no gloss. Give an error for category abbreviations that contain a space.
 * FLExTrans Version 1.3.2 available here: [FlexTrans 1.3.2.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.2.zip) - April 23, 2016.
- * Bug fixes.
+    * Bug fixes.
 * FLExTrans Version 1.3.1 available here: [FlexTrans 1.3.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.1.zip) - April 15, 2016.
- * Bug fixes.
+    * Bug fixes.
 * FLExTrans Version 1.3 available here: [FlexTrans 1.3.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.3.0.zip) - April 14, 2016.
- * Allows for processing of infixes and circumfixes.
+    * Allows for processing of infixes and circumfixes.
 * FLExTrans Version 1.1.2 available here: [FlexTrans 1.1.2.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.1.2.zip) - August 19, 2015.
- * Bug fixes.
+    * Bug fixes.
 * FLExTrans Version 1.1.1 available here: [FlexTrans 1.1.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.1.1.zip) - August 1, 2015.
- * A few bug fixes.
+    * A few bug fixes.
 * FLExTrans Version 1.1 available here: [FlexTrans 1.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.1.zip) - July 17, 2015.
- * Handles irregularly inflected forms. Handles morphology on initial component of a complex form. Preserves case on words. 
+    * Handles irregularly inflected forms. Handles morphology on initial component of a complex form. Preserves case on words. 
 * FLExTrans Version 1.0.1 available here: [FlexTrans 1.0.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.1.zip) - June 10, 2015.
- * A few bug fixes.
+    * A few bug fixes.
 * FLExTrans Version 1.0 available here: [FlexTrans 1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTrans%201.0.zip) - May 26, 2015.
 
 ### Previous versions of the Sense Linker Tool module
 This tool automates linking source and target senses. 
 * SenseLinker Version 1.0.1 available here: [FlexTransSenseLinker1.0.1.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTransSenseLinker1.0.1.zip) - May 7, 2016.
- * Better error if target database is missing.
+    * Better error if target database is missing.
 * SenseLinker Version 1.0 available here: [FlexTransSenseLinker1.0.zip](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FlexTransSenseLinker1.0.zip) - August 21, 2015.
