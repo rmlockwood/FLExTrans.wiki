@@ -1,3 +1,7 @@
+## October 10, 2017 - Introducing the RunApertium module in FLExTrans 1.4. A virtual machine is now not needed and the Apertium tools can be run in the Windows 10 Linux subsystem.
+![RunApertium](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/RunApertium.png)
+
+
 ## October 21, 2016 - Introducing the **Live Rule Tester** tool. New virtual machine setup.
 With this tool you can quickly test one or more transfer rules against words or sentences from your source text. This tool is especially helpful for finding out why transfer rules are doing what you expect them to do. You can zero in on the problem by selecting just one source word and applying the pertinent transfer rule.
 ![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/LiveRuleTester.png)
