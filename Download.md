@@ -1,9 +1,13 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.4 with Sense Linker 2.2 and Live Rule Tester 2.0) - October 10, 2017
-* Main modules: Use the Windows 10 Linux subsystem for the Apertium piece.
+[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.5 with Sense Linker 2.2, Live Rule Tester 2.2 and the new View Source/Target Apertium Text Tool 1.0) - January 10, 2018
+* The new Viewer tool displays the Apertium source or target file in a more readable manner.
+* Live Rule Tester: supports the new more readable format of Apertium lexical units, supports direct calls to Linux for the Apertium piece.
+* Main modules: Replacement file is now fully XML. Edit it in XML Mind. Suppress warnings in the ExtractSourceText module for sfm markers. Bug fix for the RunApertium module.
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
 ### Previous versions of FLExToolsWithFLExTrans
+* (FLExTrans 1.4 with Sense Linker 2.2 and Live Rule Tester 2.0) [FLExToolsWithFLExTrans.zip 1.4](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.4.zip) - October 10, 2017
+    * Main modules: Use the Windows 10 Linux subsystem for the Apertium piece.
 * (FLExTrans 1.3.10 with Sense Linker 2.2 and the new Live Rule Tester 2.0) [FLExToolsWithFLExTrans.zip 1.3.10](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.10.zip) - January 25, 2017
     * Live Rule Tester: Support for advanced Apertium transfer using 3 rule files.
     * Main modules: bug fixes
