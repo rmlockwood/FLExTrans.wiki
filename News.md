@@ -1,6 +1,15 @@
+## January 10, 2018 - Introducing the View Source/Target Apertium Text Tool in FLExTrans 1.5. A tool to give a friendly view of the Apertium files. Also the **Live Rule Tester** tool is updated to use the friendly format.
+![SourceTargetViewer](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/SourceTargetViewer.png)
+
+Previously if you wanted to check the output of the **ExtractSourceText** module, you had to understand the Apertium data stream format which looked like this:
+
+![DataStream](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/DataStreamFormat.PNG)
+
+The tool allows you to increase the text size, change the font, make it flow Right-to-Left or open the text in a browser.
+You can also toggle between viewing the source Apertium file or the target Apertium file.
+
 ## October 10, 2017 - Introducing the RunApertium module in FLExTrans 1.4. A virtual machine is now not needed and the Apertium tools can be run in the Windows 10 Linux subsystem.
 ![RunApertium](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/RunApertium.png)
-
 
 ## October 21, 2016 - Introducing the **Live Rule Tester** tool. New virtual machine setup.
 With this tool you can quickly test one or more transfer rules against words or sentences from your source text. This tool is especially helpful for finding out why transfer rules are doing what you expect them to do. You can zero in on the problem by selecting just one source word and applying the pertinent transfer rule.
