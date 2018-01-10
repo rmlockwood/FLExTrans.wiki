@@ -1,4 +1,24 @@
 IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools is part of the download for FLEXTrans. FLExTools requires **Python** which must be installed separately. Please see [these instructions](https://github.com/cdfarrow/FLExTools/wiki#Requirements) on the FLExTools Wiki.
+## Installation Instructions when using the Windows 10 Linux Subsystem for Apertium
+
+This is the recommended installation because it does not require you to have a virtual machine installed. The Fall 2017 update to the Windows 10 Creator's Edition is required. 
+
+1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
+2. Install the Windows Subsystem for Linux: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
+3. Install the Apertium system in the Linux subsystem: http://wiki.apertium.org/wiki/Install_Apertium_core_using_packaging
+(Follow the instructions under the heading Debian-based and use the nightly release) 
+4. Install Python for use with WSL
+    1. Open a Bash window (press the Windows key and "r", then type "bash" and Enter)
+    2. In the Bash window, type the following:
+         sudo apt-get install python
+    3. Follow the prompts
+5. Try a test translation!
+    1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
+    2. Close both sample FLEx projects.
+    3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder
+    4. Click on the Run All (Modify) button to run all the FLExTrans modules.
+    5. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
+    6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
 
 ## Installation Instructions when using the Apertium virtual machine (recommended)
 _After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
@@ -19,27 +39,6 @@ _After setting up the Apertium virtual machine. Transfer rules are automatically
 10.	You can now start the new virtual machine. On first boot it should look like this.![this](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/ApertiumVM.png)
 11.	On the desktop double-click on the icon labeled "flextrans-setup". If you are prompted for the password for apertium, use the password: apertium. _Running this script will set permissions and start a "cron" job which does the automatic processing of the transfer file._
 12. Try a test translation!
-    1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
-    2. Close both sample FLEx projects.
-    3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder
-    4. Click on the Run All (Modify) button to run all the FLExTrans modules.
-    5. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
-    6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
-
-## Installation Instructions when using Apertium using the Windows 10 Subsystem for Linux
-
-This will soon be the recommended installation because it does not require you to have a virtual machine installed. Unfortunately this version does not work without having the Windows 10 Creator's Edition installed and if you have the Creator's Edition installed, FLEx does not work properly. If Microsoft releases an updated Creator's Edition on October 17th as scheduled and you install it, everything should work fine. 
-
-1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
-2. Install the Windows Subsystem for Linux: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
-3. Install the Apertium system in the Linux subsystem: http://wiki.apertium.org/wiki/Install_Apertium_core_using_packaging
-(Follow the instructions under the heading Debian-based and use the nightly release) 
-4. Install Python for use with WSL
-    1. Open a Bash window (press the Windows key and "r", then type "bash" and Enter)
-    2. In the Bash window, type the following:
-         sudo apt-get install python
-    3. Follow the prompts
-5. Try a test translation!
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
     2. Close both sample FLEx projects.
     3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder
