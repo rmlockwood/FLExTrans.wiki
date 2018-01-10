@@ -21,3 +21,4 @@ You are ready to start editing.
 ## View the Bilingual Dictionary with XMLMind XML Editor (XXE)
 
 Once you have XXE installed as shown above, you can view the bilingual.dix file by opening it in XXE. Set Windows to always use XXE to open it so that you merely have to double-click on the file. Here's a sample of what it looks like:
+![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/XXETransferRules.PNG)
