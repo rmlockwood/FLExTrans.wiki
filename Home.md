@@ -15,9 +15,16 @@ Try it today.
 ![SourceAnalyzed](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/GermanAnalyzed.png)
 ## Resulting Target Text After Translation
 ![TargetResult](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/SwedishResult.png)
-## Sense Linker Tool
+## Link Senses between Languages with the Sense Linker Tool
 ![SenseLinker](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/SenseLinkerCapture.png)
-## Live Rule Testing Tool
+## Troubleshoot Transfer Rules with the Live Rule Testing Tool
 ![LiveRuleTester](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/LiveRuleTester.png)
-## XML Transfer Rule Editing
+## Edit Transfer Rules with an XML Editor
 ![TransferRules](https://github.com/rmlockwood/FLExTrans/raw/master/TransferRulesForXMLMind/XXETransferRules.PNG)
+## Examine the Bilingual Lexicon
+![Bilingual](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/Bilingual_In_XXE.PNG)
+## Make Custom Entries in the Bilingual Lexicon
+![Custom](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/Replacement_In_XXE.PNG)
+## Examine the Source and Target Texts
+![Source](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/SourceTargetViewer.png)
+![Target](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/TargetViewer.png)
