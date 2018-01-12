@@ -1,7 +1,10 @@
-IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools is part of the download for FLEXTrans. FLExTools requires **Python** which must be installed separately. Please see [these instructions](https://github.com/cdfarrow/FLExTools/wiki#Requirements) on the FLExTools Wiki.
-## Installation Instructions when using the Windows 10 Linux Subsystem for Apertium
+## Installation Instructions when using the Windows 10 Linux Subsystem for Apertium (recommended)
 
 This is the recommended installation because it does not require you to have a virtual machine installed. The Fall 2017 update to the Windows 10 Creator's Edition is required. 
+
+IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools is part of the download for FLEXTrans. FLExTools requires **Python** which must be installed separately. Please see [these instructions](https://github.com/cdfarrow/FLExTools/wiki#Requirements) on the FLExTools Wiki.
+
+Installation Steps:
 
 1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
 2. Install the Windows Subsystem for Linux: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
@@ -20,7 +23,7 @@ This is the recommended installation because it does not require you to have a v
     5. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
     6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
 
-## Installation Instructions when using the Apertium virtual machine (recommended)
+## Installation Instructions when using the Apertium virtual machine
 _After setting up the Apertium virtual machine. Transfer rules are automatically processed. A virtual machine is required to use the Live Rule Tester Tool._  
 
 1. Unzip the [FLExToolsWithFLExTrans.zip 1.3.10](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.3.10.zip) file somewhere on your harddrive.
