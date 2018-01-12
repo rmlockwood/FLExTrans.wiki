@@ -1,4 +1,7 @@
-## January 10, 2018 - Introducing the View Source/Target Apertium Text Tool in FLExTrans 1.5. A tool to give a friendly view of the Apertium files. Also the **Live Rule Tester** tool is updated to use the friendly format.
+## Latest News: January 10, 2018 - FLExTrans 1.5 - Introducing the View Source/Target Apertium Text Tool ##
+
+Introducing the View Source/Target Apertium Text Tool in FLExTrans 1.5. A tool to give a friendly view of the Apertium files. Also the **Live Rule Tester** tool is updated to use the friendly format.
+
 ![SourceTargetViewer](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/SourceTargetViewer.png)
 
 Previously if you wanted to check the output of the **ExtractSourceText** module, you had to understand the Apertium data stream format which looked like this:
