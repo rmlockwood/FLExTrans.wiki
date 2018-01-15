@@ -8,17 +8,18 @@ Installation Steps:
 
 1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
 2. Install the Windows Subsystem for Linux: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
-3. Install the Apertium system in the Linux subsystem: http://wiki.apertium.org/wiki/Install_Apertium_core_using_packaging
-(Follow the instructions under the heading Debian-based and use the nightly release) 
-4. Install Python for use with WSL
-    1. Open a Bash window (press the Windows key and "r", then type "bash" and Enter)
-    2. In the Bash window, type the following:
-         sudo apt-get install python
+3. Install the Apertium system in the Linux subsystem: 
+    1. Open a Bash window (press the Windows key, type "bash" and Enter)
+    2. Type: `wget https://apertium.projectjj.com/apt/install-nightly.sh -O - | sudo bash`
+    3. Type: `sudo apt-get -f install apertium-all-dev`
+4. Install Python for use with WSL:
+    1. In the Bash window, type the following:
+         `sudo apt-get install python`
     3. Follow the prompts
 5. Try a test translation!
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExToolsX.X.X folder. You can restore them by double-clicking on them.
     2. Close both sample FLEx projects.
-    3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder
+    3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExToolsX.X.X folder (You will get a Security Warning box that comes up. Untick the box that says "Always ask before opening this file" and click Open.)
     4. Click on the Run All (Modify) button to run all the FLExTrans modules.
     5. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
     6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
