@@ -2,17 +2,16 @@
 
 This is the recommended installation because it does not require you to have a virtual machine installed. The Fall 2017 update to the Windows 10 Creator's Edition is required. 
 
-IMPORTANT: FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools is part of the download for FLEXTrans. FLExTools requires **Python** which must be installed separately. Please see [these instructions](https://github.com/cdfarrow/FLExTools/wiki#Requirements) on the FLExTools Wiki.
-
 Installation Steps:
 
+1. FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools requires **Python 32-bit for Windows** which must be installed separately. [Download it here](https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi). Double-click the file to run the install.
 1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
-2. Install the Windows Subsystem for Linux: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
+2. Install the Windows Subsystem for Linux and Install your Linux Distribution of Choice (use Ubuntu): https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
 3. Install the Apertium system in the Linux subsystem: 
     1. Open a Bash window (press the Windows key, type "bash" and Enter)
     2. Type: `wget https://apertium.projectjj.com/apt/install-nightly.sh -O - | sudo bash`
     3. Type: `sudo apt-get -f install apertium-all-dev`
-4. Install Python for use with WSL:
+4. Install Python for Linux for use with Windows Subsystem for Linux:
     1. In the Bash window, type the following:
          `sudo apt-get install python`
     3. Follow the prompts
