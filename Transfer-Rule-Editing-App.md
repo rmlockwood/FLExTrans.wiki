@@ -7,7 +7,7 @@ This editor gives you a nice graphical interface for creating your transfer rule
 Here's the steps you take to get it working:
 
 1.	Install XXE. See instructions on this [website](https://software.sil.org/xlingpaper/download/downloadthe-xmlmind-xml-editor/). (This is the same editor used with [XLingPaper](https://software.sil.org/xlingpaper/))
-2.	Extract the zip file [ApertiumForXMLmind.zip](https://github.com/rmlockwood/FLExTrans/raw/master/XXEaddon/ApertiumForXMLmind.zip) to the %AppData%\XMLmind\XMLEditor5\addon folder. You can get to this target folder by pasting the previous %AppData... path into File Explorer.
+2.	Extract the zip file [ApertiumForXMLmind.zip](https://github.com/rmlockwood/FLExTrans/raw/master/XXEaddon/ApertiumForXMLmind.zip) to the %AppData%\XMLmind\XMLEditor7\addon folder. You can get to this target folder by pasting the previous %AppData... path into File Explorer.
 3. You will now need to clear the Quick Start cache. To do this, select Options > Preferences from the XXE menu. Select Advanced > Cached data and click the **Clear** button next to Quick Start cache.
 3.	Then either 
      1. Create a new Transfer Rule document (File->New->Apertium Transfer Rules Document->Minimal Rule Set) OR
