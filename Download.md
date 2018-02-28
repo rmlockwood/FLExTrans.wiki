@@ -1,12 +1,11 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.5.1 with Sense Linker 2.2, Live Rule Tester 2.2 and the new View Source/Target Apertium Text Tool 1.0) - January 10, 2018
-* The new Viewer tool displays the Apertium source or target file in a more readable manner.
-* Live Rule Tester: supports the new more readable format of Apertium lexical units, supports direct calls to Linux for the Apertium piece.
-* Main modules: Replacement file is now fully XML. Edit it in XML Mind. Suppress warnings in the ExtractSourceText module for sfm markers. Bug fix for the RunApertium module.
+[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.5.1 with Sense Linker 2.2.1, Live Rule Tester 2.2.1 & Source/Target Viewer 1.0) - February 28, 2018
+* The new Set Up Transfer Rule Grammatical Categories tool initializes the grammatical categories in the transfer rules file.
+* Bug fixes in the main modules and other tools
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
 ### Previous versions of FLExToolsWithFLExTrans
-* (FLExTrans 1.5 with Sense Linker 2.2, Live Rule Tester 2.2 & View Source/Target Tool 1.0) [FLExToolsWithFLExTrans.zip 1.5](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.5.zip) - January 10, 2018
+* (FLExTrans 1.5 with Sense Linker 2.2, Live Rule Tester 2.2 & Source/Target Viewer 1.0) [FLExToolsWithFLExTrans.zip 1.5](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.5.zip) - January 10, 2018
   * The new Viewer tool displays the Apertium source or target file in a more readable manner.
   * Live Rule Tester: supports the new more readable format of Apertium lexical units, supports direct calls to Linux for the Apertium piece.
   * Main modules: Replacement file is now fully XML. Edit it in XML Mind. Suppress warnings in the ExtractSourceText module for sfm markers. Bug fix for the RunApertium module.
