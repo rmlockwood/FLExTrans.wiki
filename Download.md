@@ -1,5 +1,5 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.5.1 with Sense Linker 2.2.1, Live Rule Tester 2.2.1 & Source/Target Viewer 1.0) - February 28, 2018
+[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.5.1 with Sense Linker 2.2.1, Live Rule Tester 2.2.1 & Set Up Transfer Rule Grammatical Categories Tool 1.0) - February 28, 2018
 * The new Set Up Transfer Rule Grammatical Categories tool initializes the grammatical categories in the transfer rules file.
 * Bug fixes in the main modules and other tools
 
