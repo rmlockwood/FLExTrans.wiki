@@ -1,10 +1,13 @@
 ## Latest Version
-[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.5.1 with Sense Linker 2.2.1, Live Rule Tester 2.2.1 & Set Up Transfer Rule Grammatical Categories Tool 1.0) - February 28, 2018
-* The new Set Up Transfer Rule Grammatical Categories tool initializes the grammatical categories in the transfer rules file.
+[FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.6 with Sense Linker 2.2.1 & Live Rule Tester 3.0) - May 23, 2018
+* The Live Rule Tester Tool has a great new feature for previewing the synthesis result for a word or words that you transferred with the tool. Now you can test a word from beginning to end all in the Live Rule Tester Tool.
 * Bug fixes in the main modules and other tools
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
 ### Previous versions of FLExToolsWithFLExTrans
+* (FLExTrans 1.5.1 with Sense Linker 2.2.1, Live Rule Tester 2.2.1 & Set Up Transfer Rule Grammatical Categories Tool 1.0) [FLExToolsWithFLExTrans.zip 1.5.1](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.5.1.zip) - February 28, 2018
+* The new Set Up Transfer Rule Grammatical Categories tool initializes the grammatical categories in the transfer rules file.
+* Bug fixes in the main modules and other tools
 * (FLExTrans 1.5 with Sense Linker 2.2, Live Rule Tester 2.2 & Source/Target Viewer 1.0) [FLExToolsWithFLExTrans.zip 1.5](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.5.zip) - January 10, 2018
   * The new Viewer tool displays the Apertium source or target file in a more readable manner.
   * Live Rule Tester: supports the new more readable format of Apertium lexical units, supports direct calls to Linux for the Apertium piece.
