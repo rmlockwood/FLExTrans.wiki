@@ -4,7 +4,7 @@ This is the recommended installation because it does not require you to have a v
 
 Installation Steps:
 
-1. FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools requires **Python 32-bit for Windows** which must be installed separately. [Download it here](https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi). Double-click the file to run the install.
+1. FLExTrans is a Windows tool that uses an application called FLExTools. FLExTools requires **Python 32-bit for Windows** which must be installed separately. [Download it here](https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi). Double-click the file to run the install.
 1. Unzip the [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) file somewhere on your harddrive.
 2. Install the Windows Subsystem for Linux and Install your Linux Distribution of Choice (use Ubuntu): https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
 3. Install the Apertium system in the Linux subsystem: 
