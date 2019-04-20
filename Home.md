@@ -28,3 +28,5 @@ Try it today.
 ## Examine the Source and Target Texts
 ![Source](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/SourceTargetViewer.png)
 ![Target](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/WebsiteImages/TargetViewer.png)
+## View the Testbed Log
+![LogView](https://github.com/rmlockwood/FLExTrans/raw/master/Doc/Images/TestbedLogViewer.PNG)
