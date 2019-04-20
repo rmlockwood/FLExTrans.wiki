@@ -1,6 +1,6 @@
 ## Latest Version
 [FLExToolsWithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExToolsWithFLExTrans.zip) (FLExTrans 1.7 with Sense Linker 2.2.1 & Live Rule Tester 3.1.2) - April 20, 2019
-* FLExTrans now has a Testbed! Run the Testbed after making changes to your system (e.g. a new transfer rule) to verify that you are getting the same results as before. This is a huge help to make sure words and sentences that are translating as you expect won't start giving you different results. You add new tests to the Testbed from the Live Rule Tester tool. And now there is a collection of tools for automatically running the Testbed. There is a Testbed Log Viewer tool that you can use to see the results of your Testbed run. 
+* FLExTrans now has a Testbed feature! Run the Testbed after making changes to your system (e.g. a new transfer rule) to verify that you are getting the same results as before. This is a huge help to make sure words and sentences that are translating as you expect won't start giving you different results. You add new tests to the Testbed from the Live Rule Tester tool. And now there is a collection of tools for automatically running the Testbed. There is a Testbed Log Viewer tool that you can use to see the results of your Testbed run. 
 * Bug fixes in the main modules and other tools
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
