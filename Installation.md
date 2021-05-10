@@ -3,9 +3,9 @@
 Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows is assumed):
 
 1. FLExTrans is a Windows tool that runs on a platform called FlexTools. FlexTools requires **Python for Windows** which must be installed separately. 
-    1. [Download for 64-bit Windows](https://www.python.org/ftp/python/2.7.17/python-2.7.17.amd64.msi) 
+    1. [Download for 64-bit Windows](https://www.python.org/ftp/python/3.7.4/python-3.7.4-amd64.exe) 
     2. Double-click the file to run the install.
-    3. IMPORTANT: Make sure on the install step, **Customize Python 2.7.17** that you click on the red X next to _Add python.exe to Path_ and select _Will be installed on local hard drive_.
+    3. IMPORTANT: Make sure on the install step, **Customize Python 3.7** that you click on the red X next to _Add python.exe to Path_ and select _Will be installed on local hard drive_.
 2. Unzip the [FLExTools20WithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExTools20WithFLExTrans.zip) file somewhere on your harddrive.
 3. Install FlexTools Libraries by doing the following:
     1. Download the git program by going to: [github.com/git-for-windows/git](https://github.com/git-for-windows/git/releases/download/v2.24.1.windows.2/Git-2.24.1.2-64-bit.exe)
