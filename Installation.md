@@ -36,7 +36,8 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExTools2.0 folder. You can restore them by double-clicking on them.
     2. Close both sample FLEx projects.
     3. Start FlexTools by double-clicking on FlexTools.vbs in the FLExTools2.0 folder (You will get a Security Warning box that comes up. Untick the box that says "Always ask before opening this file" and click Open.)
-    4. Click Choose Project > German-FLExTrans-Sample
+    4. Click Choose Project
+    5. Double-click German-FLExTrans-Sample
     4. Click on the Run All (Modify) button to run all the FLExTrans modules.
     5. The German sentence 'Ich liebe dich.' (I love you.) will get translated to the Swedish 'Jag älskar dig.'
     6. Open the Swedish-FLExTrans-Sample FLEx project and refresh the list of texts. You should see Text1 appear with the Swedish translation in it.
