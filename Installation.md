@@ -22,7 +22,7 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
 4. Install the Windows Subsystem for Linux [following these instructions](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide). The basic steps are:
     1. Enable the Windows Subsystem for Linux feature. This requires a restart of your system.
     2. Install a Linux Distribution (Ubuntu 18.04 LTS is recommended). This will require creating an admin user and password for Linux.
-5. Install the Apertium system and Linux Python in the Linux subsystem: 
+5. Install the Apertium system and Linux Python in the Linux subsystem: (these instructions come from [the Apertium installation page](https://wiki.apertium.org/wiki/Install_Apertium_core_using_packaging)
     1. Open a Bash window 
         1. Press the Windows key, type "bash"
         2. Don't choose Git Bash, choose bash (by itself)
