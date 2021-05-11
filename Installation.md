@@ -27,7 +27,7 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
         1. Press the Windows key, type "bash"
         2. Don't choose Git Bash, choose bash (by itself)
     2. Type `sudo bash` and enter the Linux admin password created above.
-    2. Type: `wget https://apertium.projectjj.com/apt/install-nightly.sh -O -` (you can copy this text and then right-click in the bash window to paste it)
+    2. Type: `curl -sS https://apertium.projectjj.com/apt/install-release.sh | sudo bash` (you can copy this text and then right-click in the bash window to paste it)
     3. Type: `sudo apt-get -f install apertium-all-dev`
     4. Install Python for Linux for use with Windows Subsystem for Linux:
         1. In the Bash window, type the following: `sudo apt-get install python`
