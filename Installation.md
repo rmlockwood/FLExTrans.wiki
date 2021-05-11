@@ -9,6 +9,10 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
 2. Install [git for Windows](https://git-scm.com/download/win) (needed for installing some library dependencies)
 2. Unzip the [FLExTools20WithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExTools20WithFLExTrans.zip) file somewhere on your harddrive.
 3. Install FlexTools Libraries by doing the following:
+    1. Open a command prompt (DOS shell)
+    2. cd to the folder where you unzipped the folder above.
+    3. Type pip install -r requirements.txt
+    4. BELOW ARE OLD INSTRUCTIONS, DON'T USE
     1. Download the git program by going to: [github.com/git-for-windows/git](https://github.com/git-for-windows/git/releases/download/v2.24.1.windows.2/Git-2.24.1.2-64-bit.exe)
     2. Double-click to install git and use all the default settings for installation.
     3. Download the PyQt4 program from this link: [PyQt4 install program](https://sourceforge.net/projects/pyqt/files/PyQt4/PyQt-4.11.4/PyQt4-4.11.4-gpl-Py2.7-Qt4.8.7-x64.exe/download)
