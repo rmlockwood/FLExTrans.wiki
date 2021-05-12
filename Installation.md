@@ -11,7 +11,7 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
 3. Install FlexTools Libraries by doing the following:
     1. Open a command prompt (DOS shell)
     2. cd to the folder where you unzipped the folder above.
-    3. Type pip install -r requirements.txt
+    3. Type pip install -r requirements.txt or (OR python -m pip install -r requirements.txt)
     4. BELOW ARE OLD INSTRUCTIONS, DON'T USE
     1. Download the git program by going to: [github.com/git-for-windows/git](https://github.com/git-for-windows/git/releases/download/v2.24.1.windows.2/Git-2.24.1.2-64-bit.exe)
     2. Double-click to install git and use all the default settings for installation.
