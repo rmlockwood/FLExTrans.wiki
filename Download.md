@@ -1,9 +1,13 @@
 ## Latest Version
-[FLExTools20WithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExTools20WithFLExTrans.zip) (FLExTrans 2.0 with Sense Linker 2.2.1 & Live Rule Tester 3.1.2) - December 12, 2019
-* FLExTrans now is compatible with FLEx 9.
+[FLExTools20WithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExTools20WithFLExTrans.zip) (FLExTrans 3.2 with Sense Linker 3.0 & Live Rule Tester 3.0) - May 14, 2020
+* Support for doing syntax parsing and tree manipulation. You can now integrate with the program Use PCPATR with FLEx to parse your FLEx text syntactically. When you approve one of the parses (shown as a syntax tree) the constituent morphemes will be approved and saved in your interlinear text. You can then manipulate the syntax tree you saved with the tool TreeTran and use that as a front-end to FLExTrans. For example, you could re-order phrases such as making a preposition phrase a postpositional phrase.
+* Support for handling discontiguous complex forms in your source text.
+* FLExTrans now is written in Python 3 and integrates PyQt5.
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
-### Previous versions of FLExToolsWithFLExTrans
+### Previous versions of FLExTrans
+* (FLExTrans 2.0 with Sense Linker 2.2.1 & Live Rule Tester 3.1.2) [FLExTools20WithFLExTrans 2.0](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExTools20WithFLExTrans%202.0.zip) - December 12, 2019
+  * FLExTrans now is compatible with FLEx 9.
 * (FLExTrans 1.7 with Sense Linker 2.2.1 & Live Rule Tester 3.1.2) [FLExToolsWithFLExTrans 1.7](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.7.zip) - April 20, 2019
   * FLExTrans now has a Testbed feature! Run the Testbed after making changes to your system (e.g. a new transfer rule) to verify that you are getting the same results as before. This is a huge help to make sure words and sentences that are translating as you expect won't start giving you different results. You add new tests to the Testbed from the Live Rule Tester tool. And now there is a collection of tools for automatically running the Testbed. There is a Testbed Log Viewer tool that you can use to see the results of your Testbed run. 
   * Bug fixes in the main modules and other tools
