@@ -2,11 +2,11 @@
 
 Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows is assumed):
 
-1. Install the Windows Subsystem for Linux [following these instructions](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide). Choose veriosn 1. The basic steps are:
+1. Install the Windows Subsystem for Linux [following these instructions](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide). Choose version 1 (not version 2). The basic steps are:
     1. Enable the Windows Subsystem for Linux feature. This requires a restart of your system.
     2. Install a Linux Distribution (Ubuntu 20.04 LTS is recommended). This will require creating an admin user and password for Linux.
-2. Make sure that you have created an admin user on your Linux kernel. This is done by starting the Linux Distibuter.
-3. Run the installer (Link is missing)
+2. Make sure that you have created an admin user on your Linux kernel. This can done by starting the Linux Distributor.
+3. Run the installer (Link is missing).
 4. Try a test translation!
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExTools2.0 folder. You can restore them by double-clicking on them.
     2. Close both sample FLEx projects.
