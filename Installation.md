@@ -4,8 +4,9 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
 
 1. Install the Windows Subsystem for Linux [following these instructions](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide). Choose version 1 (not version 2). The basic steps are:
     1. Enable the Windows Subsystem for Linux feature. This requires a restart of your system.
-    2. Install a Linux Distribution (Ubuntu 20.04 LTS is recommended). This will require creating an admin user and password for Linux.
-2. If you did not create an admin user and password in the above step, start your Linux Distribution app (e.g. Ubuntu) and create your user and password.
+    2. Install a Linux Distribution (Ubuntu 20.04 LTS is recommended). This will require creating an admin user and password for Linux. Leave the terminal window open for the next command. If you closed it run the Ubuntu program to get a terminal window again.
+2. Type: `curl -sS https://apertium.projectjj.com/apt/install-release.sh | sudo bash` (you can copy this text and then right-click in the bash window to paste it)
+    3. Type: `sudo apt-get -f install apertium-all-dev`
 3. Run the installer (Link is missing). Follow the steps in the install wizard including:
     1. Install Python when given the option. (Remember to check the Add to Path checkbox)
     2. Install Git for Windows accepting all the default options. (This is needed for installing FLExTools which FLExTrans runs in)
