@@ -12,6 +12,8 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
     1. Install Python when given the option. (Remember to check the Add to Path checkbox)
     2. Install Git for Windows accepting all the default options. (This is needed for installing FLExTools which FLExTrans runs in)
     3. Install XML Mind. (This is an XML editor used to edit FLExTrans transfer rules and more)
+4. At the moment you need restart your computer and run the installer again. (Select no for Python, Git, and XML Mind)
+4. The installation is finished. You now have a FLExTools2.0 folder under Documents. You may move this folder wherever you like.
 4. Try a test translation!
     1. Restore the two sample FLEx projects, German-FLExTrans-Sample and Swedish-FLExTrans-Sample which are located in the Sample Projects folder under the FLExTools2.0 folder. You can restore them by double-clicking on them.
     2. Close both sample FLEx projects.
