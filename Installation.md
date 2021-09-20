@@ -8,7 +8,7 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
 2. Install the Apertium tools with these steps (use the password created above if prompted):
     1. In the Ubuntu terminal, type: `curl -sS https://apertium.projectjj.com/apt/install-release.sh | sudo bash` (you can copy this text and then right-click in the bash window to paste it)
     2. Type: `sudo apt-get -f install apertium-all-dev` Note: you will have to type `Y` when prompted to continue.
-3. Download the [installer](https://drive.google.com/file/d/1RAwTkC5nS9bk_X_oXN7A02GA30ryvYoz/view?usp=sharing) and run it(Link is missing). Follow the steps in the install wizard including:
+3. Download the [installer](https://drive.google.com/uc?export=download&id=1RAwTkC5nS9bk_X_oXN7A02GA30ryvYoz) and run it(Link is missing). Follow the steps in the install wizard including:
     1. Install Python when given the option. (Remember to check the Add to Path checkbox)
     2. Install Git for Windows accepting all the default options. (This is needed for installing FLExTools which FLExTrans runs in)
     3. Install XML Mind. (This is an XML editor used to edit FLExTrans transfer rules and more)
