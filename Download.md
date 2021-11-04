@@ -1,16 +1,18 @@
 ## Installer now available
 Please follow the [installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) steps if you are installing FLExTrans for the first time.
 
-If you would like to just install the [FLExTrans 3.2 modules and associated tools](https://drive.google.com/uc?export=download&id=1RAwTkC5nS9bk_X_oXN7A02GA30ryvYoz), click the link to download the installer and run it.
+If you would like to just install the [FLExTrans 3.2.1 modules and associated tools](https://drive.google.com/uc?export=download&id=1RAwTkC5nS9bk_X_oXN7A02GA30ryvYoz), click the link to download the installer and run it.
 ## Latest Version of FLExTrans modules in a zip file.
-[FLExTools20WithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExTools20WithFLExTrans.zip) (FLExTrans 3.2 with Sense Linker 3.0 & Live Rule Tester 3.0) - May 14, 2020
-* Support for doing syntax parsing and tree manipulation. You can now integrate with the program [Use PCPATR with FLEx](https://github.com/sillsdev/pcpatrflex/blob/master/PcPatrFLExDll/doc/UserDocumentation.pdf) to parse your FLEx text syntactically. When you approve one of the parses (shown as a syntax tree) the constituent morphemes will be approved and saved in your interlinear text. You can then manipulate the syntax tree you saved with the tool [TreeTran](http://downloads.sil.org/legacy/CARLA/syntactictransfer/) and use that as a front-end to FLExTrans. For example, you could re-order phrases such as making a prepositional phrase a postpositional phrase.
-* Support for handling discontiguous complex forms in your source text.
-* Now easily edit your testbed in the XXE XML editor tool. Also there's an Edit Testbed button to take you to XXE in the Live Rule Tester tool and the Testbed Log Viewer tool.
-* FLExTrans now is written in Python 3 and integrates PyQt5.
+[FLExTools20WithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExTools20WithFLExTrans.zip) (FLExTrans 3.2.1 with Sense Linker 3.0 & Live Rule Tester 3.2.5) - November 4, 2021
+* Bug fixes
 
 Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
 ### Previous versions of FLExTrans as zip files.
+* (FLExTrans 3.2 with Sense Linker 3.0 & Live Rule Tester 3.2.5) [FLExTools20WithFLExTrans 3.2](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExTools20WithFLExTrans%203.2.zip) - May 14, 2021
+  * Support for doing syntax parsing and tree manipulation. You can now integrate with the program [Use PCPATR with FLEx](https://github.com/sillsdev/pcpatrflex/blob/master/PcPatrFLExDll/doc/UserDocumentation.pdf) to parse your FLEx text syntactically. When you approve one of the parses (shown as a syntax tree) the constituent morphemes will be approved and saved in your interlinear text. You can then manipulate the syntax tree you saved with the tool [TreeTran](http://downloads.sil.org/legacy/CARLA/syntactictransfer/) and use that as a front-end to FLExTrans. For example, you could re-order phrases such as making a prepositional phrase a postpositional phrase.
+  * Support for handling discontiguous complex forms in your source text.
+  * Now easily edit your testbed in the XXE XML editor tool. Also there's an Edit Testbed button to take you to XXE in the Live Rule Tester tool and the Testbed Log Viewer tool.
+  * FLExTrans now is written in Python 3 and integrates PyQt5.
 * (FLExTrans 2.0 with Sense Linker 2.2.1 & Live Rule Tester 3.1.2) [FLExTools20WithFLExTrans 2.0](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExTools20WithFLExTrans%202.0.zip) - December 12, 2019
   * FLExTrans now is compatible with FLEx 9.
 * (FLExTrans 1.7 with Sense Linker 2.2.1 & Live Rule Tester 3.1.2) [FLExToolsWithFLExTrans 1.7](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExToolsWithFLExTrans%201.7.zip) - April 20, 2019
