@@ -6,13 +6,16 @@ Installation Steps (FLExTrans now requires FLEx 9 or higher and 64-bit Windows i
     1. Enable the Windows Subsystem for Linux feature. This requires a restart of your system.
     2. Install a Linux Distribution (Ubuntu 20.04 LTS is recommended). This will require creating an admin user and password for Linux. Leave the terminal window open for the next command. If you closed it run the Ubuntu program to get a terminal window again.
 2. Install the Apertium tools with these steps (use the password created above if prompted):
-    1. In the Ubuntu terminal, type: `curl -sS https://apertium.projectjj.com/apt/install-release.sh | sudo bash` (you can copy this text and then right-click in the bash window to paste it)
+    1. In the Ubuntu terminal, type: `curl -sS https://apertium.projectjj.com/apt/install-release.sh | sudo bash` (you can copy this text and then right-click in the terminal window to paste it)
     2. Type: `sudo apt-get -f install apertium-all-dev` Note: you will have to type `Y` when prompted to continue.
+2. Install Python for Linux for use with Windows Subsystem for Linux:
+    1. In the Ubuntu terminal, type the following: `sudo apt-get install python`
+    2. Follow the prompts
 3. Download the [installer](https://drive.google.com/uc?export=download&id=1RAwTkC5nS9bk_X_oXN7A02GA30ryvYoz) and run it. Follow the steps in the install wizard including:
     1. Install Python when given the option. (Remember to check the Add to Path checkbox)
     2. Install Git for Windows accepting all the default options. (This is needed for installing FLExTools which FLExTrans runs in)
     3. Install XML Mind. (This is an XML editor used to edit FLExTrans transfer rules and more)
-4. At the moment you do a couple last steps:
+4. Install python dependencies:
     1. Go to the FLExTools2.0 folder (under Documents)
     2. Double-click on command.bat (this will finish installing needed Python libraries)
 4. The installation is finished. You now have a FLExTools2.0 folder under Documents. You may move this folder wherever you like.
