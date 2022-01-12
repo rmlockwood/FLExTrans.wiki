@@ -1,13 +1,9 @@
-## Installer now available
-Please follow the [installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) steps if you are installing FLExTrans for the first time.
+## Latest Version of FLExTrans
+Please go to [this link](https://software.sil.org/flextrans/download/) now for downloading the latest version of FLExTrans 
 
-If you would like to just install the [FLExTrans 3.2.1 modules and associated tools](https://drive.google.com/uc?export=download&id=1RAwTkC5nS9bk_X_oXN7A02GA30ryvYoz), click the link to download the installer and run it.
-## Latest Version of FLExTrans modules in a zip file.
-[FLExTools20WithFLExTrans.zip](https://github.com/rmlockwood/FLExTrans/raw/master/FLExTools20WithFLExTrans.zip) (FLExTrans 3.2.1 with Sense Linker 3.0 & Live Rule Tester 3.2.5) - November 4, 2021
-* Bug fixes
-
-Click on the above link to download FLExTrans. See the [Installation](https://github.com/rmlockwood/FLExTrans/wiki/Installation) page for instructions on installing.
 ### Previous versions of FLExTrans as zip files.
+* (FLExTrans 3.2.1 with Sense Linker 3.0 & Live Rule Tester 3.2.5) [FLExTools20WithFLExTrans 3.2.1](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExTools20WithFLExTrans%203.2.1.zip)  - November 4, 2021
+  * Bug fixes
 * (FLExTrans 3.2 with Sense Linker 3.0 & Live Rule Tester 3.2.5) [FLExTools20WithFLExTrans 3.2](https://github.com/rmlockwood/FLExTrans/raw/master/Previous%20Versions/FLExTools20WithFLExTrans%203.2.zip) - May 14, 2021
   * Support for doing syntax parsing and tree manipulation. You can now integrate with the program [Use PCPATR with FLEx](https://github.com/sillsdev/pcpatrflex/blob/master/PcPatrFLExDll/doc/UserDocumentation.pdf) to parse your FLEx text syntactically. When you approve one of the parses (shown as a syntax tree) the constituent morphemes will be approved and saved in your interlinear text. You can then manipulate the syntax tree you saved with the tool [TreeTran](http://downloads.sil.org/legacy/CARLA/syntactictransfer/) and use that as a front-end to FLExTrans. For example, you could re-order phrases such as making a prepositional phrase a postpositional phrase.
   * Support for handling discontiguous complex forms in your source text.
